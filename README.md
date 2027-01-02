@@ -17,18 +17,18 @@
 
 ## 🔔 更新
 
-* \[2023/9/25] 更新[Qwen](https://github.com/QwenLM/Qwen) ⭐ 22,101 | 🐛 42 | 🌐 Python | 📅 2026-03-05，新增Qwen-14B和Qwen-14B-Chat模型，并更新Qwen-7B和Qwen-7B-Chat模型。相比原版Qwen-7B，新版使用更多训练数据 (2.4T token)，序列长度从2048扩展至8192。整体中文能力以及代码能力提升较多。
-* \[2023/9/22] 增加[InternLM(书生•浦语)](https://github.com/InternLM/InternLM) ⭐ 7,278 | 🐛 8 | 🌐 Python | 📅 2025-10-30，上海AI实验室与商汤科技联合香港中文大学和复旦大学开源的多语基座模型。
-* \[2023/11/26] 增强网络安全大模型[SecGPT](https://github.com/Clouditera/secgpt) ⭐ 3,138 | 🐛 49 | 🌐 Python | 📅 2025-06-25、医疗大模型[ChiMed-GPT](https://github.com/synlp/ChiMed-GPT) ⭐ 108 | 🐛 5 | 📅 2023-12-29、金融大模型[Tongyi-Finance-14B](https://modelscope.cn/models/TongyiFinance/Tongyi-Finance-14B/summary)、金融评测基准[FinanceBench](https://github.com/patronus-ai/financebench) ⭐ 396 | 🐛 12 | 🌐 Jupyter Notebook | 📅 2024-12-03和[CFBenchmark](https://github.com/TongjiFinLab/CFBenchmark) ⭐ 61 | 🐛 3 | 🌐 Python | 📅 2025-07-30。
-* \[2023/10/01] 增加[DISC-LawLLM](https://github.com/FudanDISC/DISC-LawLLM) ⭐ 961 | 🐛 31 | 🌐 Python | 📅 2025-05-27，由复旦大学开源的旨在为用户提供专业、智能、全面的法律服务的法律领域大模型。增加[FinGLM](https://github.com/MetaGLM/FinGLM) ⭐ 2,273 | 🐛 7 | 🌐 HTML | 📅 2024-05-08，致力于构建一个开放的、公益的、持久的金融大模型项目，利用开源开放来促进「AI+金融」。
-* \[2023/10/28] 增加金融大模型[DISC-FinLLM](https://github.com/FudanDISC/DISC-FinLLM) ⭐ 900 | 🐛 22 | 🌐 Python | 📅 2023-11-01、医学大模型[AlpaCare](https://github.com/XZhang97666/AlpaCare) ⭐ 93 | 🐛 1 | 🌐 Python | 📅 2025-02-08、海洋大模型[MarineGPT](https://github.com/hkust-vgd/MarineGPT) ⭐ 47 | 🐛 3 | 🌐 Python | 📅 2024-03-02。
-* \[2023/11/01] 增加由蚂蚁集团联合北京大学发布的DevOps领域大模型[DevOps-Model](https://github.com/codefuse-ai/CodeFuse-DevOps-Model) ⚠️ Archived和评测基准[DevOps-Eval](https://github.com/codefuse-ai/codefuse-devops-eval) ⭐ 657 | 🐛 8 | 🌐 Python | 📅 2024-07-10。
-* \[2023/10/03] 增加两个法律评测基准，分别为面向中国法律体系的[LawBench](https://github.com/open-compass/LawBench) ⭐ 463 | 🐛 4 | 🌐 Python | 📅 2023-11-13和美国法律体系的[LegalBench](https://github.com/HazyResearch/legalbench) ⭐ 662 | 🐛 24 | 🌐 Python | 📅 2026-03-30。
-* \[2023/9/13] 增加[夫子•明察](https://github.com/irlab-sdu/fuzi.mingcha) ⭐ 403 | 🐛 15 | 🌐 Python | 📅 2025-07-30，由山东大学、浪潮云、中国政法大学联合研发的司法大模型。
+* \[2023/9/25] 更新[Qwen](https://github.com/QwenLM/Qwen) ⭐ 22,256 | 🐛 46 | 🌐 Python | 📅 2026-03-05，新增Qwen-14B和Qwen-14B-Chat模型，并更新Qwen-7B和Qwen-7B-Chat模型。相比原版Qwen-7B，新版使用更多训练数据 (2.4T token)，序列长度从2048扩展至8192。整体中文能力以及代码能力提升较多。
+* \[2023/9/22] 增加[InternLM(书生•浦语)](https://github.com/InternLM/InternLM) ⭐ 7,275 | 🐛 10 | 🌐 Python | 📅 2025-10-30，上海AI实验室与商汤科技联合香港中文大学和复旦大学开源的多语基座模型。
+* \[2023/11/26] 增强网络安全大模型[SecGPT](https://github.com/Clouditera/secgpt) ⭐ 3,160 | 🐛 49 | 🌐 Python | 📅 2025-06-25、医疗大模型[ChiMed-GPT](https://github.com/synlp/ChiMed-GPT) ⭐ 108 | 🐛 5 | 📅 2023-12-29、金融大模型[Tongyi-Finance-14B](https://modelscope.cn/models/TongyiFinance/Tongyi-Finance-14B/summary)、金融评测基准[FinanceBench](https://github.com/patronus-ai/financebench) ⭐ 409 | 🐛 13 | 🌐 Jupyter Notebook | 📅 2024-12-03和[CFBenchmark](https://github.com/TongjiFinLab/CFBenchmark) ⭐ 60 | 🐛 3 | 🌐 Python | 📅 2025-07-30。
+* \[2023/10/01] 增加[DISC-LawLLM](https://github.com/FudanDISC/DISC-LawLLM) ⭐ 964 | 🐛 31 | 🌐 Python | 📅 2025-05-27，由复旦大学开源的旨在为用户提供专业、智能、全面的法律服务的法律领域大模型。增加[FinGLM](https://github.com/MetaGLM/FinGLM) ⭐ 2,274 | 🐛 7 | 🌐 HTML | 📅 2024-05-08，致力于构建一个开放的、公益的、持久的金融大模型项目，利用开源开放来促进「AI+金融」。
+* \[2023/10/28] 增加金融大模型[DISC-FinLLM](https://github.com/FudanDISC/DISC-FinLLM) ⭐ 900 | 🐛 22 | 🌐 Python | 📅 2023-11-01、医学大模型[AlpaCare](https://github.com/XZhang97666/AlpaCare) ⭐ 93 | 🐛 1 | 🌐 Python | 📅 2025-02-08、海洋大模型[MarineGPT](https://github.com/hkust-vgd/MarineGPT) ⭐ 48 | 🐛 3 | 🌐 Python | 📅 2024-03-02。
+* \[2023/11/01] 增加由蚂蚁集团联合北京大学发布的DevOps领域大模型[DevOps-Model](https://github.com/codefuse-ai/CodeFuse-DevOps-Model) ⚠️ Archived和评测基准[DevOps-Eval](https://github.com/codefuse-ai/codefuse-devops-eval) ⭐ 658 | 🐛 8 | 🌐 Python | 📅 2024-07-10。
+* \[2023/10/03] 增加两个法律评测基准，分别为面向中国法律体系的[LawBench](https://github.com/open-compass/LawBench) ⭐ 465 | 🐛 4 | 🌐 Python | 📅 2023-11-13和美国法律体系的[LegalBench](https://github.com/HazyResearch/legalbench) ⭐ 668 | 🐛 24 | 🌐 Python | 📅 2026-03-30。
+* \[2023/9/13] 增加[夫子•明察](https://github.com/irlab-sdu/fuzi.mingcha) ⭐ 404 | 🐛 15 | 🌐 Python | 📅 2025-07-30，由山东大学、浪潮云、中国政法大学联合研发的司法大模型。
 * \[2023/9/15] 增加[Zhongjing-LLaMA (仲景)](https://github.com/SupritYoung/Zhongjing) ⭐ 402 | 🐛 13 | 🌐 Python | 📅 2023-12-12，包含预训练、有监督微调和RLHF完整训练流程的中文医学大模型。
-* \[2023/10/19] 增加心理大模型[MentalLLaMA](https://github.com/SteveKGYang/MentalLLaMA) ⭐ 327 | 🐛 6 | 🌐 Python | 📅 2024-03-04、双语生物医学大模型[Taiyi (太一)](https://github.com/DUTIR-BioNLP/Taiyi-LLM) ⭐ 173 | 🐛 0 | 🌐 Python | 📅 2025-07-28、海洋大模型[OceanGPT](https://www.zjukg.org/project/OceanGPT/)。
+* \[2023/10/19] 增加心理大模型[MentalLLaMA](https://github.com/SteveKGYang/MentalLLaMA) ⭐ 326 | 🐛 6 | 🌐 Python | 📅 2024-03-04、双语生物医学大模型[Taiyi (太一)](https://github.com/DUTIR-BioNLP/Taiyi-LLM) ⭐ 174 | 🐛 0 | 🌐 Python | 📅 2025-07-28、海洋大模型[OceanGPT](https://www.zjukg.org/project/OceanGPT/)。
 * \[2023/10/10] 增加由云智慧智能研究院和北航联合研发的面向运维领域的大模型[OWL](https://github.com/HC-Guo/Owl) ⭐ 239 | 🐛 5 | 🌐 Python | 📅 2024-06-30和评测基准[OWL-Bench](https://github.com/HC-Guo/Owl#owl-bench) ⭐ 239 | 🐛 5 | 🌐 Python | 📅 2024-06-30。增加中文法律大模型评测基准[LAiW](https://github.com/Dai-shen/LAiW) ⭐ 91 | 🐛 4 | 🌐 Python | 📅 2024-07-03。
-* \[2023/10/05] 增加心理大模型[ChatPsychiatrist](https://github.com/EmoCareAI/ChatPsychiatrist) ⭐ 165 | 🐛 1 | 🌐 Python | 📅 2024-03-12、金融大模型[InvestLM](https://github.com/AbaciNLP/InvestLM) ⭐ 160 | 🐛 4 | 🌐 Python | 📅 2024-11-12、农业大模型[AgriGPT](https://github.com/AgriGPTs/AgriGPTs) ⭐ 30 | 🐛 2 | 📅 2023-10-04和医疗大模型[WiNGPT2](https://github.com/winninghealth/WiNGPT2) ⭐ 436 | 🐛 2 | 🌐 Python | 📅 2024-11-28。
+* \[2023/10/05] 增加心理大模型[ChatPsychiatrist](https://github.com/EmoCareAI/ChatPsychiatrist) ⭐ 166 | 🐛 1 | 🌐 Python | 📅 2024-03-12、金融大模型[InvestLM](https://github.com/AbaciNLP/InvestLM) ⭐ 161 | 🐛 4 | 🌐 Python | 📅 2024-11-12、农业大模型[AgriGPT](https://github.com/AgriGPTs/AgriGPTs) ⭐ 30 | 🐛 2 | 📅 2023-10-04和医疗大模型[WiNGPT2](https://github.com/winninghealth/WiNGPT2) ⭐ 433 | 🐛 2 | 🌐 Python | 📅 2024-11-28。
 * \[2023/9/14] 增加[WeaverBird (织工鸟)](https://github.com/ant-research/fin_domain_llm) ⭐ 89 | 🐛 1 | 🌐 Python | 📅 2024-04-06，可接入本地知识与网络搜索能力的金融领域对话大模型。
 
 ## 📜 目录
@@ -55,40 +55,40 @@
 
 |                                                   模型                                                   |                                 大小                                 |                                             机构                                            |                                                       论文                                                       |
 | :----------------------------------------------------------------------------------------------------: | :----------------------------------------------------------------: | :---------------------------------------------------------------------------------------: | :------------------------------------------------------------------------------------------------------------: |
-|  [LLaMA2](https://github.com/facebookresearch/llama) ⭐ 59,643 \| 🐛 537 \| 🌐 Python \| 📅 2025-01-26  |           7B/7B-Chat <br> 13B/13B-Chat <br> 70B/70B-Chat           |                                [Meta](https://ai.meta.com/)                               |                                    [paper](https://arxiv.org/abs/2307.09288)                                   |
-|    [ChatGLM3-6B](https://github.com/THUDM/ChatGLM3) ⭐ 13,624 \| 🐛 37 \| 🌐 Python \| 📅 2025-01-13    |                          6B-Base/6B/6B-32K                         | [清华大学](https://github.com/THUDM/ChatGLM3) ⭐ 13,624 \| 🐛 37 \| 🌐 Python \| 📅 2025-01-13 |                                    [paper](https://arxiv.org/abs/2210.02414)                                   |
-|         [Qwen](https://github.com/QwenLM/Qwen) ⭐ 22,101 \| 🐛 42 \| 🌐 Python \| 📅 2026-03-05         | 1.8B/1.8B-Chat <br> 7B/7B-Chat <br> 14B/14B-Chat <br> 72B/72B-Chat |                             [阿里云](https://qianwen.aliyun.com/)                            |                                    [paper](https://arxiv.org/abs/2309.16609)                                   |
-| [Baichuan2](https://github.com/baichuan-inc/Baichuan2) ⭐ 4,067 \| 🐛 282 \| 🌐 Python \| 📅 2024-11-08 |                    7B/7B-Chat <br> 13B/13B-Chat                    |                          [百川智能](https://www.baichuan-ai.com/home)                         |                                    [paper](https://arxiv.org/abs/2309.10305)                                   |
-|     [InternLM](https://github.com/InternLM/InternLM) ⭐ 7,278 \| 🐛 8 \| 🌐 Python \| 📅 2025-10-30     |                    7B/7B-Chat <br> 20B/20B-Chat                    |                        [上海AI实验室](https://internlm.intern-ai.org.cn)                       | [paper](https://github.com/InternLM/InternLM-techreport/blob/main/InternLM.pdf) ⭐ 893 \| 🐛 6 \| 📅 2023-06-07 |
+|  [LLaMA2](https://github.com/facebookresearch/llama) ⭐ 59,707 \| 🐛 548 \| 🌐 Python \| 📅 2025-01-26  |           7B/7B-Chat <br> 13B/13B-Chat <br> 70B/70B-Chat           |                                [Meta](https://ai.meta.com/)                               |                                    [paper](https://arxiv.org/abs/2307.09288)                                   |
+|    [ChatGLM3-6B](https://github.com/THUDM/ChatGLM3) ⭐ 13,604 \| 🐛 39 \| 🌐 Python \| 📅 2025-01-13    |                          6B-Base/6B/6B-32K                         | [清华大学](https://github.com/THUDM/ChatGLM3) ⭐ 13,604 \| 🐛 39 \| 🌐 Python \| 📅 2025-01-13 |                                    [paper](https://arxiv.org/abs/2210.02414)                                   |
+|         [Qwen](https://github.com/QwenLM/Qwen) ⭐ 22,256 \| 🐛 46 \| 🌐 Python \| 📅 2026-03-05         | 1.8B/1.8B-Chat <br> 7B/7B-Chat <br> 14B/14B-Chat <br> 72B/72B-Chat |                             [阿里云](https://qianwen.aliyun.com/)                            |                                    [paper](https://arxiv.org/abs/2309.16609)                                   |
+| [Baichuan2](https://github.com/baichuan-inc/Baichuan2) ⭐ 4,058 \| 🐛 283 \| 🌐 Python \| 📅 2024-11-08 |                    7B/7B-Chat <br> 13B/13B-Chat                    |                          [百川智能](https://www.baichuan-ai.com/home)                         |                                    [paper](https://arxiv.org/abs/2309.10305)                                   |
+|     [InternLM](https://github.com/InternLM/InternLM) ⭐ 7,275 \| 🐛 10 \| 🌐 Python \| 📅 2025-10-30    |                    7B/7B-Chat <br> 20B/20B-Chat                    |                        [上海AI实验室](https://internlm.intern-ai.org.cn)                       | [paper](https://github.com/InternLM/InternLM-techreport/blob/main/InternLM.pdf) ⭐ 891 \| 🐛 6 \| 📅 2023-06-07 |
 
 ### 🧩 领域模型
 
 #### 🏥 医疗
 
-* [MedicalGPT](https://github.com/shibing624/MedicalGPT) ⭐ 5,911 | 🐛 6 | 🌐 Python | 📅 2026-09-15
+* [MedicalGPT](https://github.com/shibing624/MedicalGPT) ⭐ 5,943 | 🐛 5 | 🌐 Python | 📅 2026-12-18
   ![](https://img.shields.io/github/stars/shibing624/MedicalGPT.svg?style=social)
   * 该项目开源了医疗大模型MedicalGPT，实现了包括增量预训练、有监督微调、RLHF(奖励建模、强化学习训练)和DPO(直接偏好优化)。
 
-* [BenTsao (本草)](https://github.com/SCIR-HI/Huatuo-Llama-Med-Chinese) ⭐ 4,998 | 🐛 28 | 🌐 Python | 📅 2026-07-04
+* [BenTsao (本草)](https://github.com/SCIR-HI/Huatuo-Llama-Med-Chinese) ⭐ 4,997 | 🐛 28 | 🌐 Python | 📅 2026-07-04
   ![](https://img.shields.io/github/stars/SCIR-HI/Huatuo-Llama-Med-Chinese.svg?style=social)
   \[[paper](https://arxiv.org/abs/2304.06975)]
   * 该项目开源了经过中文医学指令微调的大语言模型集，包括LLaMA、Alpaca-Chinese、Bloom、活字模型等。我们基于医学知识图谱以及医学文献，结合ChatGPT API构建了中文医学指令微调数据集，并以此对各种基模型进行了指令微调，提高了基模型在医疗领域的问答效果。
 
-* [ChatDoctor](https://github.com/Kent0n-Li/ChatDoctor) ⭐ 3,621 | 🐛 49 | 🌐 Python | 📅 2024-05-17
+* [ChatDoctor](https://github.com/Kent0n-Li/ChatDoctor) ⭐ 3,619 | 🐛 50 | 🌐 Python | 📅 2024-05-17
   ![](https://img.shields.io/github/stars/Kent0n-Li/ChatDoctor.svg?style=social)
   \[[paper](https://arxiv.org/abs/2303.14070)]
   * 该项目开源了医疗大模型ChatDoctor，在LLaMA的基础上训练得到。
 
-* [HuatuoGPT (华佗)](https://github.com/FreedomIntelligence/HuatuoGPT) ⭐ 1,334 | 🐛 3 | 🌐 Python | 📅 2024-12-16
+* [HuatuoGPT (华佗)](https://github.com/FreedomIntelligence/HuatuoGPT) ⭐ 1,339 | 🐛 3 | 🌐 Python | 📅 2024-12-16
   ![](https://img.shields.io/github/stars/FreedomIntelligence/HuatuoGPT.svg?style=social)
   \[[paper](https://arxiv.org/abs/2305.15075)]
   * 该项目开源了医疗大模型HuatuoGPT，包括基于Baichuan-7B训练得到的HuatuoGPT-7B和基于Ziya-LLaMA-13B-Pretrain-v1训练得到的HuatuoGPT-13B。
 
-* [XrayGLM](https://github.com/WangRongsheng/XrayGLM) ⭐ 1,084 | 🐛 28 | 🌐 Python | 📅 2024-11-20
+* [XrayGLM](https://github.com/WangRongsheng/XrayGLM) ⭐ 1,086 | 🐛 28 | 🌐 Python | 📅 2024-11-20
   ![](https://img.shields.io/github/stars/WangRongsheng/XrayGLM.svg?style=social)
   * 该项目开源了中文多模态医学数据集及模型，其在医学影像诊断和多轮交互对话上显示出了非凡的潜力。
 
-* [Med-ChatGLM](https://github.com/SCIR-HI/Med-ChatGLM) ⭐ 1,041 | 🐛 30 | 🌐 Python | 📅 2023-05-19
+* [Med-ChatGLM](https://github.com/SCIR-HI/Med-ChatGLM) ⭐ 1,044 | 🐛 30 | 🌐 Python | 📅 2023-05-19
   ![](https://img.shields.io/github/stars/SCIR-HI/Med-ChatGLM.svg?style=social)
   * 该项目开源了经过中文医学指令微调的ChatGLM-6B模型，微调数据与BenTsao相同。
 
@@ -96,7 +96,7 @@
   ![](https://img.shields.io/github/stars/WangRongsheng/CareGPT.svg?style=social)
   * 该项目开源了医疗大模型CareGPT (关怀GPT)，同时它集合了数十个公开可用的医疗微调数据集和开放可用的医疗大语言模型，包含LLM的训练、测评、部署等以促进医疗LLM快速发展。
 
-* [BianQue (扁鹊)](https://github.com/scutcyr/BianQue) ⭐ 896 | 🐛 22 | 🌐 Python | 📅 2023-10-25
+* [BianQue (扁鹊)](https://github.com/scutcyr/BianQue) ⭐ 898 | 🐛 22 | 🌐 Python | 📅 2023-10-25
   ![](https://img.shields.io/github/stars/scutcyr/BianQue.svg?style=social)
   \[[paper](https://arxiv.org/abs/2310.15896)]
   * 该项目开源了生活空间健康大模型。结合当前开源的中文医疗问答数据集（MedDialog-CN、IMCS-V2、CHIP-MDCFNPC、MedDG、cMedQA2、Chinese-medical-dialogue-data），分析其中的单轮/多轮特性以及医生问询特性，结合自建的生活空间健康对话大数据，构建了千万级别规模的扁鹊健康大数据BianQueCorpus，基于扁鹊健康大数据BianQueCorpus，选择ChatGLM-6B作为初始化模型，经过全量参数的指令微调训练得到BianQue。
@@ -106,16 +106,16 @@
   \[[paper](https://arxiv.org/abs/2304.01097)]
   * 基于ChatGLM-6B的中文问诊模型，通过中文医疗对话数据集进行微调，实现了包括lora、p-tuningv2等微调及部署。
 
-* [QiZhenGPT](https://github.com/CMKRG/QiZhenGPT) ⭐ 783 | 🐛 8 | 🌐 Python | 📅 2024-08-09
+* [QiZhenGPT](https://github.com/CMKRG/QiZhenGPT) ⭐ 781 | 🐛 8 | 🌐 Python | 📅 2024-08-09
   ![](https://img.shields.io/github/stars/CMKRG/QiZhenGPT.svg?style=social)
   * 该项目利用启真医学知识库构建的中文医学指令数据集，并基于此在Chinese-LLaMA-Plus-7B、CaMA-13B、ChatGLM-6B模型上进行指令精调，大幅提高了模型在中文医疗场景下效果。
 
-* [SoulChat (灵心)](https://github.com/scutcyr/SoulChat) ⭐ 777 | 🐛 16 | 🌐 Python | 📅 2024-06-15
+* [SoulChat (灵心)](https://github.com/scutcyr/SoulChat) ⭐ 776 | 🐛 16 | 🌐 Python | 📅 2024-06-15
   ![](https://img.shields.io/github/stars/scutcyr/SoulChat.svg?style=social)
   \[[paper](https://arxiv.org/abs/2311.00273)]
   * 该项目开源了心理健康大模型SoulChat (灵心)，该模型以ChatGLM-6B作为初始化模型，经过百万规模心理咨询领域中文长文本指令与多轮共情对话数据联合指令微调得到。
 
-* [MindChat (漫谈)](https://github.com/X-D-Lab/MindChat) ⭐ 722 | 🐛 5 | 🌐 Python | 📅 2024-09-13
+* [MindChat (漫谈)](https://github.com/X-D-Lab/MindChat) ⭐ 723 | 🐛 5 | 🌐 Python | 📅 2024-09-13
   ![](https://img.shields.io/github/stars/X-D-Lab/MindChat.svg?style=social)
   * 该项目开源了心理大模型MindChat (漫谈)，该模型采用了经过人工清洗的约20万条的高质量多轮心理对话数据进行训练，涵盖工作、家庭、学习、生活、社交、安全等多个方面，期望从心理咨询、心理评估、心理诊断、心理治疗四个维度帮助人们纾解心理压力与解决心理困惑, 提高心理健康水平。
 
@@ -124,25 +124,25 @@
   \[[paper](https://arxiv.org/abs/2304.14454)]
   * 该项目开源了医疗大模型PMC-LLaMA，包括预训练版本的MedLLaMA\_13B和指令微调版本的PMC\_LLaMA\_13B。
 
-* [ChatMed](https://github.com/michael-wzhu/ChatMed) ⭐ 629 | 🐛 8 | 🌐 Python | 📅 2023-07-16
+* [ChatMed](https://github.com/michael-wzhu/ChatMed) ⭐ 628 | 🐛 8 | 🌐 Python | 📅 2023-07-16
   ![](https://img.shields.io/github/stars/michael-wzhu/ChatMed.svg?style=social)
   * 该项目开源了中文医疗大模型ChatMed-Consult，以中文医疗在线问诊数据集ChatMed\_Consult\_Dataset的50w+在线问诊+ChatGPT回复作为训练集，基于LlaMA-7b采用LoRA微调得到。
 
-* [DISC-MedLLM](https://github.com/FudanDISC/DISC-MedLLM) ⭐ 569 | 🐛 16 | 🌐 Python | 📅 2023-10-28
+* [DISC-MedLLM](https://github.com/FudanDISC/DISC-MedLLM) ⭐ 570 | 🐛 16 | 🌐 Python | 📅 2023-10-28
   ![](https://img.shields.io/github/stars/FudanDISC/DISC-MedLLM.svg?style=social)
   \[[paper](https://arxiv.org/abs/2308.14346)]
   * 该项目是由复旦大学发布的针对医疗健康对话式场景而设计的医疗领域大模型与数据集，该模型由DISC-Med-SFT数据集基于Baichuan-13B-Base指令微调得到，有效地对齐了医疗场景下的人类偏好，弥合了通用语言模型输出与真实世界医疗对话之间的差距。
 
-* [ZhongJing (仲景)](https://github.com/pariskang/CMLM-ZhongJing) ⭐ 543 | 🐛 10 | 🌐 Jupyter Notebook | 📅 2026-06-10
+* [ZhongJing (仲景)](https://github.com/pariskang/CMLM-ZhongJing) ⭐ 545 | 🐛 10 | 🌐 Jupyter Notebook | 📅 2026-06-10
   ![](https://img.shields.io/github/stars/pariskang/CMLM-ZhongJing.svg?style=social)
   * 该项目开源了中医大模型ZhongJing (仲景)，该模型旨在阐明中医博大精深之知识，传承古代智慧与现代技术创新，最终为医学领域提供可信赖和专业的工具。
 
-* [MeChat](https://github.com/qiuhuachuan/smile) ⭐ 538 | 🐛 2 | 🌐 Python | 📅 2024-11-17
+* [MeChat](https://github.com/qiuhuachuan/smile) ⭐ 539 | 🐛 2 | 🌐 Python | 📅 2024-11-17
   ![](https://img.shields.io/github/stars/qiuhuachuan/smile.svg?style=social)
   \[[paper](https://arxiv.org/abs/2305.00450)]
   * 该项目开源了中文心理健康支持对话大模型与数据集。模型由ChatGLM-6B LoRA 16-bit指令微调得到。数据集通过ChatGPT改写真实的心理互助QA为多轮的心理健康支持多轮对话，该数据集含有56k个多轮对话，其对话主题、词汇和篇章语义更加丰富多样，更加符合在长程多轮对话的应用场景。
 
-* [ShenNong-TCM-LLM (神农)](https://github.com/michael-wzhu/ShenNong-TCM-LLM) ⭐ 516 | 🐛 7 | 🌐 Python | 📅 2023-08-31
+* [ShenNong-TCM-LLM (神农)](https://github.com/michael-wzhu/ShenNong-TCM-LLM) ⭐ 520 | 🐛 7 | 🌐 Python | 📅 2023-08-31
   ![](https://img.shields.io/github/stars/michael-wzhu/ShenNong-TCM-LLM.svg?style=social)
   * 该项目开源了中文中医药大模型ShenNong-TCM-LLM，以开源的中医药知识图谱为基础，采用以实体为中心的自指令方法，调用ChatGPT得到2.6w+中医药指令数据集ChatMed\_TCM\_Dataset，基于该数据集以LlaMA为底座，采用LoRA微调得到。
 
@@ -150,11 +150,11 @@
   ![](https://img.shields.io/github/stars/openmedlab/PULSE.svg?style=social)
   * 该项目开源了中文医疗大模型PULSE，该模型使用约4,000,000个中文医学领域和通用领域的指令微调数据进行微调，支持医学领域的各种自然语言处理任务，包括健康教育、医师考试问题、报告解读、医疗记录结构化以及模拟诊断和治疗。
 
-* [Sunsimiao (孙思邈)](https://github.com/thomas-yanxin/Sunsimiao) ⭐ 469 | 🐛 6 | 🌐 Python | 📅 2024-09-13
+* [Sunsimiao (孙思邈)](https://github.com/thomas-yanxin/Sunsimiao) ⭐ 470 | 🐛 6 | 🌐 Python | 📅 2024-09-13
   ![](https://img.shields.io/github/stars/thomas-yanxin/Sunsimiao.svg?style=social)
   * 该项目开源了中文医疗大模型Sunsimiao，该模型基于baichuan-7B和ChatGLM-6B底座模型在十万级高质量的中文医疗数据中微调而得。
 
-* [WiNGPT2](https://github.com/winninghealth/WiNGPT2) ⭐ 436 | 🐛 2 | 🌐 Python | 📅 2024-11-28
+* [WiNGPT2](https://github.com/winninghealth/WiNGPT2) ⭐ 433 | 🐛 2 | 🌐 Python | 📅 2024-11-28
   ![](https://img.shields.io/github/stars/winninghealth/WiNGPT2.svg?style=social)
   * WiNGPT是一个基于GPT的医疗垂直领域大模型，旨在将专业的医学知识、医疗信息、数据融会贯通，为医疗行业提供智能化的医疗问答、诊断支持和医学知识等信息服务，提高诊疗效率和医疗服务质量。
 
@@ -163,12 +163,12 @@
   \[[paper](https://arxiv.org/abs/2308.03549)]
   * 该项目开源了首个包含预训练、有监督微调和 RLHF 完整训练流程的中文医学大模型，展现出了很好的泛化能力，在某些对话场景中甚至接近专业医生的专业水平。此外，还开源了一个包含 70,000 条完全来源于真实医患对话的多轮对话数据集。该数据集包含大量医生主动提问的语句，有助于提升模型的主动医疗询问能力。
 
-* [MentalLLaMA](https://github.com/SteveKGYang/MentalLLaMA) ⭐ 327 | 🐛 6 | 🌐 Python | 📅 2024-03-04
+* [MentalLLaMA](https://github.com/SteveKGYang/MentalLLaMA) ⭐ 326 | 🐛 6 | 🌐 Python | 📅 2024-03-04
   ![](https://img.shields.io/github/stars/SteveKGYang/MentalLLaMA.svg?style=social)
   \[[paper](https://arxiv.org/abs/2309.13567)]
   * 该项目开源了心理大模型MentalLLaMA，可以用于社交媒体上可解释的心理健康分析。
 
-* [TCMLLM](https://github.com/2020MEAI/TCMLLM) ⭐ 280 | 🐛 9 | 🌐 Python | 📅 2025-05-27
+* [TCMLLM](https://github.com/2020MEAI/TCMLLM) ⭐ 282 | 🐛 9 | 🌐 Python | 📅 2025-05-27
   ![](https://img.shields.io/github/stars/2020MEAI/TCMLLM.svg?style=social)
   * 该项目拟通过大模型方式实现中医临床辅助诊疗（病证诊断、处方推荐等）中医药知识问答等任务，推动中医知识问答、临床辅助诊疗等领域的快速发展。目前针对中医临床智能诊疗问题中的处方推荐任务，发布了中医处方推荐大模型TCMLLM-PR，通过整合真实世界临床病历、医学典籍与中医教科书等数据，构建了包含68k数据条目的处方推荐指令微调数据集，在ChatGLM大模型上进行微调得到。
 
@@ -176,19 +176,19 @@
   ![](https://img.shields.io/github/stars/HIT-SCIR-SC/QiaoBan.svg?style=social)
   * 该项目开源了儿童情感对话大模型QiaoBan，基于开源通用大模型，使用通用域人机对话、单轮指令数据以及儿童情感陪伴对话数据进行指令微调，研发出适用于儿童情感陪伴的大模型。
 
-* [Taiyi (太一)](https://github.com/DUTIR-BioNLP/Taiyi-LLM) ⭐ 173 | 🐛 0 | 🌐 Python | 📅 2025-07-28
+* [Taiyi (太一)](https://github.com/DUTIR-BioNLP/Taiyi-LLM) ⭐ 174 | 🐛 0 | 🌐 Python | 📅 2025-07-28
   ![](https://img.shields.io/github/stars/DUTIR-BioNLP/Taiyi-LLM.svg?style=social)
   \[[paper](https://arxiv.org/abs/2311.11608)]
   * 该项目开源了中英双语生物医学大模型Taiyi (太一)，旨在探索大模型在生物医学领域中双语自然语言处理多任务的能力。
 
-* [HuangDI (皇帝)](https://github.com/Zlasejd/HuangDI) ⭐ 166 | 🐛 7 | 🌐 Python | 📅 2024-12-11
-  ![](https://img.shields.io/github/stars/Zlasejd/HuangDI.svg?style=social)
-  * 该项目开源了中医大模型HuangDI (皇帝)，该模型首先在Ziya-LLaMA-13B-V1基座模型的基础上加入中医教材、中医各类网站数据等语料库，训练出一个具有中医知识理解力的预训练模型，之后在此基础上通过海量的中医古籍指令对话数据及通用指令数据进行有监督微调，使得模型具备中医古籍知识问答能力。
-
-* [ChatPsychiatrist](https://github.com/EmoCareAI/ChatPsychiatrist) ⭐ 165 | 🐛 1 | 🌐 Python | 📅 2024-03-12
+* [ChatPsychiatrist](https://github.com/EmoCareAI/ChatPsychiatrist) ⭐ 166 | 🐛 1 | 🌐 Python | 📅 2024-03-12
   ![](https://img.shields.io/github/stars/EmoCareAI/ChatPsychiatrist.svg?style=social)
   \[[paper](https://arxiv.org/abs/2309.15461)]
   * 该项目开源了基于LLaMA-7B微调得到的心理大模型ChatPsychiatrist，该模型可以迅速识别心理问题，并提供量身定制的治疗建议。
+
+* [HuangDI (皇帝)](https://github.com/Zlasejd/HuangDI) ⭐ 166 | 🐛 7 | 🌐 Python | 📅 2024-12-11
+  ![](https://img.shields.io/github/stars/Zlasejd/HuangDI.svg?style=social)
+  * 该项目开源了中医大模型HuangDI (皇帝)，该模型首先在Ziya-LLaMA-13B-V1基座模型的基础上加入中医教材、中医各类网站数据等语料库，训练出一个具有中医知识理解力的预训练模型，之后在此基础上通过海量的中医古籍指令对话数据及通用指令数据进行有监督微调，使得模型具备中医古籍知识问答能力。
 
 * [ChiMed-GPT](https://github.com/synlp/ChiMed-GPT) ⭐ 108 | 🐛 5 | 📅 2023-12-29
   ![](https://img.shields.io/github/stars/synlp/ChiMed-GPT.svg?style=social)
@@ -210,20 +210,20 @@
 
 #### ⚖ 法律
 
-* [ChatLaw](https://github.com/PKU-YuanGroup/ChatLaw) ⭐ 7,641 | 🐛 66 | 📅 2025-01-04
+* [ChatLaw](https://github.com/PKU-YuanGroup/ChatLaw) ⭐ 7,661 | 🐛 66 | 📅 2025-01-04
   ![](https://img.shields.io/github/stars/PKU-YuanGroup/ChatLaw.svg?style=social)
   \[[paper](https://arxiv.org/abs/2306.16092)]
   * 由北大开源的一系列法律大模型，使用大量法律新闻、法律论坛、法条、司法解释、法律咨询、法考题、判决文书等原始文本来构造对话数据，包括基于姜子牙-13B、Anima-33B训练而来的ChatLaw-13B和ChatLaw-33B。此外，还开源了ChatLaw-Text2Vec，使用93w条判决案例做成的数据集基于BERT训练了一个相似度匹配模型，可将用户提问信息和对应的法条相匹配。
 
-* [LaWGPT](https://github.com/pengxiao-song/LaWGPT) ⭐ 6,051 | 🐛 86 | 🌐 Python | 📅 2024-06-11
+* [LaWGPT](https://github.com/pengxiao-song/LaWGPT) ⭐ 6,048 | 🐛 86 | 🌐 Python | 📅 2024-06-11
   ![](https://img.shields.io/github/stars/pengxiao-song/LaWGPT.svg?style=social)
   * 该系列模型在通用中文基座模型（如Chinese-LLaMA、ChatGLM等）的基础上扩充法律领域专有词表、大规模中文法律语料预训练，增强了大模型在法律领域的基础语义理解能力。在此基础上，构造法律领域对话问答数据集、中国司法考试数据集进行指令精调，提升了模型对法律内容的理解和执行能力。
 
-* [LawGPT\_zh (獬豸)](https://github.com/LiuHC0428/LAW-GPT) ⭐ 1,196 | 🐛 28 | 🌐 Python | 📅 2024-05-13
+* [LawGPT\_zh (獬豸)](https://github.com/LiuHC0428/LAW-GPT) ⭐ 1,197 | 🐛 28 | 🌐 Python | 📅 2024-05-13
   ![](https://img.shields.io/github/stars/LiuHC0428/LAW-GPT.svg?style=social)
   * 本项目开源的中文法律通用模型由ChatGLM-6B LoRA 16-bit指令微调得到。数据集包括现有的法律问答数据集和基于法条和真实案例指导的self-Instruct构建的高质量法律文本问答，提高了通用语言大模型在法律领域的表现，提高了模型回答的可靠性和专业程度。
 
-* [LexiLaw](https://github.com/CSHaitao/LexiLaw) ⭐ 1,059 | 🐛 53 | 🌐 Python | 📅 2026-03-12
+* [LexiLaw](https://github.com/CSHaitao/LexiLaw) ⭐ 1,067 | 🐛 53 | 🌐 Python | 📅 2026-03-12
   ![](https://img.shields.io/github/stars/CSHaitao/LexiLaw.svg?style=social)
   * LexiLaw是一个经过微调的中文法律大模型，它基于ChatGLM-6B架构，通过在法律领域的数据集上进行微调，使其在提供法律咨询和支持方面具备更高的性能和专业性。该模型旨在为法律从业者、学生和普通用户提供准确、可靠的法律咨询服务。无论是需要针对具体法律问题的咨询，还是对法律条款、案例解析、法规解读等方面的查询，LexiLaw都能够提供有益的建议和指导。
 
@@ -232,7 +232,7 @@
   \[[paper](https://arxiv.org/abs/2305.15062)]
   * 该项目开源了法律领域的指令微调数据和基于LLaMA训练的中文法律大模型Lawyer LLaMA。Lawyer LLaMA首先在大规模法律语料上进行了预训练，让它系统的学习中国的法律知识体系。在此基础上，借助ChatGPT收集了一批对中国国家统一法律职业资格考试客观题的分析和对法律咨询的回答，利用收集到的数据对模型进行指令微调，让模型习得将法律知识应用到具体场景中的能力。
 
-* [DISC-LawLLM](https://github.com/FudanDISC/DISC-LawLLM) ⭐ 961 | 🐛 31 | 🌐 Python | 📅 2025-05-27
+* [DISC-LawLLM](https://github.com/FudanDISC/DISC-LawLLM) ⭐ 964 | 🐛 31 | 🌐 Python | 📅 2025-05-27
   ![](https://img.shields.io/github/stars/FudanDISC/DISC-LawLLM.svg?style=social)
   \[[paper](https://arxiv.org/abs/2309.11325)]
   * DISC-LawLLM 是一个旨在为用户提供专业、智能、全面的法律服务的法律领域大模型，由复旦大学数据智能与社会计算实验室 (Fudan-DISC) 开发并开源，包括 DISC-LawLLM-13B 模型 和 DISC-Law-SFT 数据集。
@@ -241,7 +241,7 @@
   ![](https://img.shields.io/github/stars/zhihaiLLM/wisdomInterrogatory.svg?style=social)
   * 由浙江大学、阿里巴巴达摩院以及华院计算三家单位共同设计研发的法律大模型，基于Baichuan-7B进行了法律领域数据的二次预训练与指令微调，并设计了知识增强的推理流程。
 
-* [夫子•明察](https://github.com/irlab-sdu/fuzi.mingcha) ⭐ 403 | 🐛 15 | 🌐 Python | 📅 2025-07-30
+* [夫子•明察](https://github.com/irlab-sdu/fuzi.mingcha) ⭐ 404 | 🐛 15 | 🌐 Python | 📅 2025-07-30
   ![](https://img.shields.io/github/stars/irlab-sdu/fuzi.mingcha.svg?style=social)
   * 夫子•明察司法大模型是由山东大学、浪潮云、中国政法大学联合研发，以 ChatGLM 为大模型底座，基于海量中文无监督司法语料（包括各类判决文书、法律法规等）与有监督司法微调数据（包括法律问答、类案检索）训练的中文司法大模型。该模型支持法条检索、案例分析、三段论推理判决以及司法对话等功能，旨在为用户提供全方位、高精准的法律咨询与解答服务。
 
@@ -259,17 +259,17 @@
 
 #### 💰 金融
 
-* [FinGPT](https://github.com/AI4Finance-Foundation/FinGPT) ⭐ 21,755 | 🐛 49 | 🌐 Jupyter Notebook | 📅 2026-11-18
+* [FinGPT](https://github.com/AI4Finance-Foundation/FinGPT) ⭐ 21,899 | 🐛 34 | 🌐 Jupyter Notebook | 📅 2027-01-02
   ![](https://img.shields.io/github/stars/AI4Finance-Foundation/FinGPT.svg?style=social)
   \[[paper1](https://arxiv.org/abs/2306.06031)]
   \[[paper2](https://arxiv.org/abs/2310.04793)]
   * 该项目开源了多个金融大模型，包括ChatGLM2-6B+LoRA和LLaMA2-7B+LoRA等金融大模型，收集了包括金融新闻、社交媒体、财报等中英文训练数据。
 
-* [FinGLM](https://github.com/MetaGLM/FinGLM) ⭐ 2,273 | 🐛 7 | 🌐 HTML | 📅 2024-05-08
+* [FinGLM](https://github.com/MetaGLM/FinGLM) ⭐ 2,274 | 🐛 7 | 🌐 HTML | 📅 2024-05-08
   ![](https://img.shields.io/github/stars/MetaGLM/FinGLM.svg?style=social)
   * 致力于构建一个开放的、公益的、持久的金融大模型项目，利用开源开放来促进「AI+金融」。
 
-* [XuanYuan (轩辕)](https://github.com/Duxiaoman-DI/XuanYuan) ⭐ 1,325 | 🐛 30 | 🌐 Python | 📅 2025-01-07
+* [XuanYuan (轩辕)](https://github.com/Duxiaoman-DI/XuanYuan) ⭐ 1,326 | 🐛 30 | 🌐 Python | 📅 2025-01-07
   ![](https://img.shields.io/github/stars/Duxiaoman-DI/XuanYuan.svg?style=social)
   \[[paper](https://arxiv.org/abs/2305.12002)]
   * 轩辕是国内首个开源的千亿级中文对话大模型，同时也是首个针对中文金融领域优化的千亿级开源对话大模型。轩辕在BLOOM-176B的基础上针对中文通用领域和金融领域进行了针对性的预训练与微调，它不仅可以应对通用领域的问题，也可以解答与金融相关的各类问题，为用户提供准确、全面的金融信息和建议。
@@ -279,7 +279,7 @@
   \[[paper](https://arxiv.org/abs/2310.15205)]
   * DISC-FinLLM是一个金融领域的大语言模型，是由面向不同金融场景的4个模组：金融咨询、金融文本分析、金融计算、金融知识检索问答构成的多专家智慧金融系统。这些模组分别在金融NLP任务、人类试题、资料分析和时事分析等四个评测中展现出明显优势，证明了DISC-FinLLM能为广泛的金融领域提供强有力的支持。
 
-* [PIXIU (貔貅)](https://github.com/chancefocus/PIXIU) ⭐ 896 | 🐛 13 | 🌐 Jupyter Notebook | 📅 2026-10-08
+* [PIXIU (貔貅)](https://github.com/chancefocus/PIXIU) ⭐ 898 | 🐛 14 | 🌐 Jupyter Notebook | 📅 2026-10-08
   ![](https://img.shields.io/github/stars/chancefocus/PIXIU.svg?style=social)
   \[[paper](https://arxiv.org/abs/2306.05443)]
   * 该项目开源了金融领域指令微调数据集FIT，大模型FinMA及评测基准FLARE。
@@ -293,7 +293,7 @@
   \[[paper](https://arxiv.org/abs/2302.09432)]
   * 该项目开源了中文金融领域语料库BBT-FinCorpus，知识增强型大模型BBT-FinT5及评测基准CFLEB。
 
-* [InvestLM](https://github.com/AbaciNLP/InvestLM) ⭐ 160 | 🐛 4 | 🌐 Python | 📅 2024-11-12
+* [InvestLM](https://github.com/AbaciNLP/InvestLM) ⭐ 161 | 🐛 4 | 🌐 Python | 📅 2024-11-12
   ![](https://img.shields.io/github/stars/AbaciNLP/InvestLM.svg?style=social)
   \[[paper](https://arxiv.org/abs/2309.13064)]
   * 该项目开源了基于LLaMA-65B微调得到的英文金融大模型。
@@ -313,18 +313,18 @@
 
 #### 🎓 教育
 
-* [EduChat](https://github.com/icalk-nlp/EduChat) ⭐ 974 | 🐛 4 | 🌐 Jupyter Notebook | 📅 2025-07-18
+* [EduChat](https://github.com/icalk-nlp/EduChat) ⭐ 975 | 🐛 4 | 🌐 Jupyter Notebook | 📅 2025-07-18
   ![](https://img.shields.io/github/stars/icalk-nlp/EduChat.svg?style=social)
   \[[paper](https://arxiv.org/abs/2308.02773)]
   * 该项目开源了针对教育垂直领域的对话大模型，主要研究以预训练大模型为基底的教育对话大模型相关技术，融合多样化的教育垂直领域数据，辅以指令微调、价值观对齐等方法，提供教育场景下自动出题、作业批改、情感支持、课程辅导、高考咨询等丰富功能，服务于广大老师、学生和家长群体，助力实现因材施教、公平公正、富有温度的智能教育。
 
-* [桃李 (Taoli)](https://github.com/blcuicall/taoli) ⭐ 194 | 🐛 6 | 🌐 Python | 📅 2023-11-13
+* [桃李 (Taoli)](https://github.com/blcuicall/taoli) ⭐ 195 | 🐛 6 | 🌐 Python | 📅 2023-11-13
   ![](https://img.shields.io/github/stars/blcuicall/taoli.svg?style=social)
   * 该项目开源了适用于国际中文教育领域的大模型，基于目前国际中文教育领域流通的500余册国际中文教育教材与教辅书、汉语水平考试试题以及汉语学习者词典等，构建了国际中文教育资源库。通过多种形式的指令构造了共计88000条的高质量国际中文教育问答数据集，并利用收集到的数据对模型进行指令微调，让模型习得将国际中文教育知识应用到具体场景中的能力。
 
 #### ➕ 其他
 
-* [SecGPT](https://github.com/Clouditera/secgpt) ⭐ 3,138 | 🐛 49 | 🌐 Python | 📅 2025-06-25
+* [SecGPT](https://github.com/Clouditera/secgpt) ⭐ 3,160 | 🐛 49 | 🌐 Python | 📅 2025-06-25
   ![](https://img.shields.io/github/stars/Clouditera/secgpt.svg?style=social)
   ![](https://img.shields.io/badge/安全-blue)
   * 该项目开源了网络安全大模型SecGPT，该模型基于Baichuan-13B采用Lora做预训练和SFT训练，还开源了相关预训练和指令微调数据集。
@@ -334,7 +334,7 @@
   ![](https://img.shields.io/badge/多领域-blue)
   * 该项目开源了多领域大模型YaYi (雅意)，该模型在百万级人工构造的高质量领域数据上进行指令微调得到，训练数据覆盖媒体宣传、舆情分析、公共安全、金融风控、城市治理等五大领域，上百种自然语言指令任务。
 
-* [OpenBioMed](https://github.com/PharMolix/OpenBioMed) ⭐ 1,114 | 🐛 41 | 🌐 Python | 📅 2026-07-22
+* [OpenBioMed](https://github.com/PharMolix/OpenBioMed) ⭐ 1,124 | 🐛 41 | 🌐 Python | 📅 2026-07-22
   ![](https://img.shields.io/github/stars/PharMolix/OpenBioMed.svg?style=social)
   \[[paper1](https://arxiv.org/abs/2308.09442)]
   \[[paper2](https://arxiv.org/abs/2307.09484)]
@@ -342,7 +342,7 @@
   ![](https://img.shields.io/badge/生物医学-blue)
   * 该项目开源了若干多模态生物医学大模型，包括多模态生物医药大模型BioMedGPT、多模态小分子基础模型DrugFM和MolFM、细胞表示学习模型CellLM等。
 
-* [TransGPT (致远)](https://github.com/DUOMO/TransGPT) ⭐ 837 | 🐛 19 | 🌐 Python | 📅 2023-09-14
+* [TransGPT (致远)](https://github.com/DUOMO/TransGPT) ⭐ 836 | 🐛 19 | 🌐 Python | 📅 2023-09-14
   ![](https://img.shields.io/github/stars/DUOMO/TransGPT.svg?style=social)
   ![](https://img.shields.io/badge/交通-blue)
   * 该项目开源了交通大模型TransGPT (致远)，主要致力于在真实交通行业中发挥实际价值。它能够实现交通情况预测、智能咨询助手、公共交通服务、交通规划设计、交通安全教育、协助管理、交通事故报告和分析、自动驾驶辅助系统等功能。TransGPT作为一个通用常识交通大模型，可以为道路工程、桥梁工程、隧道工程、公路运输、水路运输、城市公共交通运输、交通运输经济、交通运输安全等行业提供通识常识。以此为基础，可以落脚到特定的交通应用场景中。
@@ -352,17 +352,17 @@
   ![](https://img.shields.io/badge/运维-blue)
   * 该项目开源了由蚂蚁集团联合北京大学研发的DevOps领域大模型DevOps-Model。
 
-* [AutoAudit](https://github.com/ddzipp/AutoAudit) ⭐ 352 | 🐛 4 | 🌐 HTML | 📅 2025-02-28
+* [AutoAudit](https://github.com/ddzipp/AutoAudit) ⭐ 351 | 🐛 4 | 🌐 HTML | 📅 2025-02-28
   ![](https://img.shields.io/github/stars/ddzipp/AutoAudit.svg?style=social)
   ![](https://img.shields.io/badge/安全-blue)
   * 该项目开源了网络安全大模型AutoAudit，其目标是为安全审计和网络防御提供强大的自然语言处理能力。它具备分析恶意代码、检测网络攻击、预测安全漏洞等功能，为安全专业人员提供有力的支持。
 
-* [StarWhisper (星语)](https://github.com/Yu-Yang-Li/StarWhisper) ⭐ 333 | 🐛 12 | 🌐 Python | 📅 2026-10-19
+* [StarWhisper (星语)](https://github.com/Yu-Yang-Li/StarWhisper) ⭐ 335 | 🐛 12 | 🌐 Python | 📅 2026-10-19
   ![](https://img.shields.io/github/stars/Yu-Yang-Li/StarWhisper.svg?style=social)
   ![](https://img.shields.io/badge/天文-blue)
   * 在天文科学教育联盟、集思谱文献平台、司天工程的支持下，基于天文大模型StarGLM开发经验，我们进一步训练了星语StarWhisper系列模型(包括6B,7B,13B,14B,20B)。以进一步缓解大模型在天文通用知识的幻觉现象，为接下来可处理天文多模态任务、部署于望远镜阵列的科学具身智能——司天大脑打下基础。
 
-* [EcomGPT](https://github.com/Alibaba-NLP/EcomGPT) ⭐ 279 | 🐛 10 | 🌐 Python | 📅 2023-09-26
+* [EcomGPT](https://github.com/Alibaba-NLP/EcomGPT) ⭐ 280 | 🐛 10 | 🌐 Python | 📅 2023-09-26
   ![](https://img.shields.io/github/stars/Alibaba-NLP/EcomGPT.svg?style=social)
   \[[paper](https://arxiv.org/abs/2308.06966)]
   ![](https://img.shields.io/badge/电商-blue)
@@ -391,7 +391,7 @@
   ![](https://img.shields.io/badge/科技-blue)
   * 该项目开源了科技论文大模型Mozi (墨子)，可以用于科技文献的问答和情感支持。
 
-* [MarineGPT](https://github.com/hkust-vgd/MarineGPT) ⭐ 47 | 🐛 3 | 🌐 Python | 📅 2024-03-02
+* [MarineGPT](https://github.com/hkust-vgd/MarineGPT) ⭐ 48 | 🐛 3 | 🌐 Python | 📅 2024-03-02
   \[[paper](https://arxiv.org/abs/2310.13596)]
   ![](https://img.shields.io/badge/海洋-blue)
   * 该项目开源了首个专为海洋领域设计的视觉语言模型MarineGPT。
@@ -415,64 +415,64 @@
 
 ## 📏 评测基准
 
-* [C-Eval](https://github.com/SJTU-LIT/ceval) ⭐ 1,879 | 🐛 7 | 🌐 Python | 📅 2025-07-27
+* [C-Eval](https://github.com/SJTU-LIT/ceval) ⭐ 1,883 | 🐛 8 | 🌐 Python | 📅 2025-07-27
   ![](https://img.shields.io/github/stars/SJTU-LIT/ceval.svg?style=social)
   \[[paper](https://arxiv.org/abs/2305.08322)]
   ![](https://img.shields.io/badge/多学科-blue)
   * C-Eval是一个由上海交通大学发布的中文基础模型评测基准，包含了13948个多项选择题，涵盖了人文，社科，理工，其他专业四个大方向，52个学科，从中学到大学研究生以及职业考试。
 
-* [FLARE](https://github.com/chancefocus/PIXIU) ⭐ 896 | 🐛 13 | 🌐 Jupyter Notebook | 📅 2026-10-08
+* [FLARE](https://github.com/chancefocus/PIXIU) ⭐ 898 | 🐛 14 | 🌐 Jupyter Notebook | 📅 2026-10-08
   ![](https://img.shields.io/github/stars/chancefocus/PIXIU.svg?style=social)
   \[[paper](https://arxiv.org/abs/2306.05443)]
   ![](https://img.shields.io/badge/金融-blue)
   * FLARE是一个金融评测基准，包含了金融知识理解和预测等任务。
 
-* [CBLUE](https://github.com/CBLUEbenchmark/CBLUE) ⭐ 863 | 🐛 0 | 🌐 Python | 📅 2023-05-03
+* [CBLUE](https://github.com/CBLUEbenchmark/CBLUE) ⭐ 864 | 🐛 0 | 🌐 Python | 📅 2023-05-03
   ![](https://img.shields.io/github/stars/CBLUEbenchmark/CBLUE.svg?style=social)
   \[[paper](https://arxiv.org/abs/2106.08087)]
   ![](https://img.shields.io/badge/医疗-blue)
   * CBLUE是一个中文医学语言理解评测基准，包含8个中文医疗语言理解任务。
 
-* [CMMLU](https://github.com/haonan-li/CMMLU) ⭐ 840 | 🐛 6 | 🌐 Python | 📅 2024-12-06
+* [CMMLU](https://github.com/haonan-li/CMMLU) ⭐ 840 | 🐛 8 | 🌐 Python | 📅 2024-12-06
   ![](https://img.shields.io/github/stars/haonan-li/CMMLU.svg?style=social)
   \[[paper](https://arxiv.org/abs/2306.09212)]
   ![](https://img.shields.io/badge/多学科-blue)
   * CMMLU是一个综合性的中文评测基准，专门用于评估语言模型在中文语境下的知识和推理能力。CMMLU涵盖了从基础学科到高级专业水平的67个主题。它包括：需要计算和推理的自然科学，需要知识的人文科学和社会科学,以及需要生活常识的中国驾驶规则等。此外，CMMLU中的许多任务具有中国特定的答案，可能在其他地区或语言中并不普遍适用。因此是一个完全中国化的中文测试基准。
 
-* [AGIEval](https://github.com/ruixiangcui/AGIEval) ⭐ 776 | 🐛 9 | 🌐 Python | 📅 2024-06-13
+* [AGIEval](https://github.com/ruixiangcui/AGIEval) ⭐ 778 | 🐛 10 | 🌐 Python | 📅 2024-06-13
   ![](https://img.shields.io/github/stars/ruixiangcui/AGIEval.svg?style=social)
   \[[paper](https://arxiv.org/abs/2304.06364)]
   ![](https://img.shields.io/badge/多学科-blue)
   * AGIEval是一个由微软发布的评测基准，用于评估大模型在人类认知任务中的表现，包含了20个面向普通考生的官方、公开、高标准入学和资格考试，包括普通大学入学考试 (中国高考和美国SAT考试)、法学院入学考试、数学竞赛和律师资格考试、国家公务员考试等。
 
-* [LegalBench](https://github.com/HazyResearch/legalbench) ⭐ 662 | 🐛 24 | 🌐 Python | 📅 2026-03-30
+* [LegalBench](https://github.com/HazyResearch/legalbench) ⭐ 668 | 🐛 24 | 🌐 Python | 📅 2026-03-30
   ![](https://img.shields.io/github/stars/HazyResearch/legalbench.svg?style=social)
   \[[paper](https://arxiv.org/abs/2308.11462)]
   ![](https://img.shields.io/badge/法律-blue)
   * LegalBench 是一个面向美国法律体系的法律评测基准，包含162个法律推理任务。
 
-* [DevOps-Eval](https://github.com/codefuse-ai/codefuse-devops-eval) ⭐ 657 | 🐛 8 | 🌐 Python | 📅 2024-07-10
+* [DevOps-Eval](https://github.com/codefuse-ai/codefuse-devops-eval) ⭐ 658 | 🐛 8 | 🌐 Python | 📅 2024-07-10
   ![](https://img.shields.io/github/stars/codefuse-ai/codefuse-devops-eval.svg?style=social)
   ![](https://img.shields.io/badge/运维-blue)
   * DevOps-Eval是由蚂蚁集团联合北京大学发布的面向DevOps领域的大语言模型评测基准。
 
-* [LawBench](https://github.com/open-compass/LawBench) ⭐ 463 | 🐛 4 | 🌐 Python | 📅 2023-11-13
+* [LawBench](https://github.com/open-compass/LawBench) ⭐ 465 | 🐛 4 | 🌐 Python | 📅 2023-11-13
   ![](https://img.shields.io/github/stars/open-compass/LawBench.svg?style=social)
   \[[paper](https://arxiv.org/abs/2309.16289)]
   ![](https://img.shields.io/badge/法律-blue)
   * LawBench 是一个面向中国法律体系的法律评测基准。LawBench 模拟了司法认知的三个维度，并选择了20个任务来评估大模型的能力。与一些仅有多项选择题的现有基准相比，LawBench 包含了更多与现实世界应用密切相关的任务类型，如法律实体识别、阅读理解、犯罪金额计算和咨询等。
 
-* [PromptCBLUE](https://github.com/michael-wzhu/PromptCBLUE) ⭐ 396 | 🐛 5 | 🌐 Python | 📅 2024-01-23
-  ![](https://img.shields.io/github/stars/michael-wzhu/PromptCBLUE.svg?style=social)
-  \[[paper](https://arxiv.org/abs/2310.14151)]
-  ![](https://img.shields.io/badge/医疗-blue)
-  * PromptCBLUE是一个面向中文医疗场景的评测基准，通过对CBLUE基准进行二次开发，将16种不同的医疗场景NLP任务全部转化为基于提示的语言生成任务。
-
-* [FinanceBench](https://github.com/patronus-ai/financebench) ⭐ 396 | 🐛 12 | 🌐 Jupyter Notebook | 📅 2024-12-03
+* [FinanceBench](https://github.com/patronus-ai/financebench) ⭐ 409 | 🐛 13 | 🌐 Jupyter Notebook | 📅 2024-12-03
   ![](https://img.shields.io/github/stars/patronus-ai/financebench.svg?style=social)
   \[[paper](https://arxiv.org/abs/2311.11944)]
   ![](https://img.shields.io/badge/金融-blue)
   * FinanceBench是一个用于评估开放式金融问题问答的评测基准，包含 10,231 个有关上市公司的问题，以及相应的答案。
+
+* [PromptCBLUE](https://github.com/michael-wzhu/PromptCBLUE) ⭐ 395 | 🐛 5 | 🌐 Python | 📅 2024-01-23
+  ![](https://img.shields.io/github/stars/michael-wzhu/PromptCBLUE.svg?style=social)
+  \[[paper](https://arxiv.org/abs/2310.14151)]
+  ![](https://img.shields.io/badge/医疗-blue)
+  * PromptCBLUE是一个面向中文医疗场景的评测基准，通过对CBLUE基准进行二次开发，将16种不同的医疗场景NLP任务全部转化为基于提示的语言生成任务。
 
 * [FinEval](https://github.com/SUFE-AIFLM-Lab/FinEval) ⭐ 293 | 🐛 5 | 🌐 Python | 📅 2025-06-23
   ![](https://img.shields.io/github/stars/SUFE-AIFLM-Lab/FinEval.svg?style=social)
@@ -486,7 +486,7 @@
   ![](https://img.shields.io/badge/金融-blue)
   * CFLEB是一个中文金融评测基准，包含两项语言生成任务和四项语言理解任务。
 
-* [LexGLUE](https://github.com/coastalcph/lex-glue) ⭐ 275 | 🐛 1 | 🌐 Python | 📅 2025-07-23
+* [LexGLUE](https://github.com/coastalcph/lex-glue) ⭐ 276 | 🐛 1 | 🌐 Python | 📅 2025-07-23
   ![](https://img.shields.io/github/stars/coastalcph/lex-glue.svg?style=social)
   \[[paper](https://arxiv.org/abs/2110.00976)]
   ![](https://img.shields.io/badge/法律-blue)
@@ -516,7 +516,7 @@
   ![](https://img.shields.io/badge/多学科-blue)
   * MMCU是一个综合性的中文评测基准，包括来自医学、法律、心理学和教育等四大领域的测试。
 
-* [CFBenchmark](https://github.com/TongjiFinLab/CFBenchmark) ⭐ 61 | 🐛 3 | 🌐 Python | 📅 2025-07-30
+* [CFBenchmark](https://github.com/TongjiFinLab/CFBenchmark) ⭐ 60 | 🐛 3 | 🌐 Python | 📅 2025-07-30
   ![](https://img.shields.io/github/stars/TongjiFinLab/CFBenchmark.svg?style=social)
   \[[paper](https://arxiv.org/abs/2311.05812)]
   ![](https://img.shields.io/badge/金融-blue)
@@ -553,17 +553,17 @@
 
 ### 🤝 友情链接
 
-* [Awesome AIGC Tutorials](https://github.com/luban-agi/Awesome-AIGC-Tutorials) ⭐ 4,568 | 🐛 14 | 📅 2024-03-31
+* [Awesome AIGC Tutorials](https://github.com/luban-agi/Awesome-AIGC-Tutorials) ⭐ 4,587 | 🐛 21 | 📅 2024-03-31
   * 该项目收集了关于AIGC的各种精选教程和资源，既适合初学者也适合进阶AI爱好者。
-* [Awesome Code LLM](https://github.com/codefuse-ai/Awesome-Code-LLM) ⭐ 3,456 | 🐛 26 | 📅 2026-05-20
+* [Awesome Code LLM](https://github.com/codefuse-ai/Awesome-Code-LLM) ⭐ 3,467 | 🐛 30 | 📅 2026-05-20
   * 该项目收集了代码大模型相关论文，并整理出一篇综述。
-* [CodeFuse-ChatBot](https://github.com/codefuse-ai/codefuse-chatbot) ⭐ 1,291 | 🐛 8 | 🌐 Python | 📅 2024-07-01
+* [CodeFuse-ChatBot](https://github.com/codefuse-ai/codefuse-chatbot) ⭐ 1,293 | 🐛 9 | 🌐 Python | 📅 2024-07-01
   * CodeFuse-ChatBot是由蚂蚁CodeFuse团队开发的开源AI智能助手，致力于简化和优化软件开发生命周期中的各个环节。
 * [Awesome Tool Learning](https://github.com/luban-agi/Awesome-Tool-Learning) ⭐ 124 | 🐛 3 | 📅 2023-12-27
   * 该项目收集了关于工具学习的资源，包括论文、框架和应用。
-* [Awesome LLM reasoning](https://github.com/luban-agi/Awesome-LLM-reasoning) ⭐ 90 | 🐛 2 | 📅 2024-03-04
+* [Awesome LLM reasoning](https://github.com/luban-agi/Awesome-LLM-reasoning) ⭐ 89 | 🐛 2 | 📅 2024-03-04
   * 该项目收集了关于大语言模型推理方面的资源，包括论文、数据集等。
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
